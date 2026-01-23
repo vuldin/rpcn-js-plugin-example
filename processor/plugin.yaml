@@ -1,0 +1,5 @@
+name: uppercase
+summary: Convert message payloads to uppercase
+command: ["node", "uppercase-processor.js"]
+type: processor
+fields: []

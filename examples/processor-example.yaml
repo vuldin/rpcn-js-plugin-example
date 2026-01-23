@@ -1,0 +1,11 @@
+# Example Redpanda Connect configuration using the uppercase processor plugin
+
+input:
+  stdin: {}
+
+pipeline:
+  processors:
+    - uppercase: {}
+
+output:
+  stdout: {}

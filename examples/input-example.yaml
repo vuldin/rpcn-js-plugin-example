@@ -1,0 +1,9 @@
+# Example Redpanda Connect configuration using the counter input plugin
+
+input:
+  counter:
+    max_count: 10
+    delay_ms: 500
+
+output:
+  stdout: {}

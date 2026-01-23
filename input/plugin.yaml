@@ -1,0 +1,13 @@
+name: counter
+summary: Generate sequential numbered messages
+command: ["node", "counter-input.js"]
+type: input
+fields:
+  - name: max_count
+    type: int
+    description: Maximum number of messages to generate
+    default: 100
+  - name: delay_ms
+    type: int
+    description: Delay between messages in milliseconds
+    default: 1000

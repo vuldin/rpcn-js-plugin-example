@@ -1,0 +1,19 @@
+{
+  "name": "redpanda-connect-nodejs-plugin-example",
+  "version": "1.0.0",
+  "description": "Example NodeJS plugins for Redpanda Connect using gRPC",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "gen-proto": "grpc_tools_node_protoc --js_out=import_style=commonjs,binary:./generated --grpc_out=grpc_js:./generated --proto_path=./proto proto/redpanda/runtime/v1alpha1/*.proto proto/google/protobuf/*.proto",
+    "processor": "node processor/uppercase-processor.js",
+    "input": "node input/counter-input.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.0",
+    "@grpc/proto-loader": "^0.7.13"
+  },
+  "devDependencies": {
+    "grpc-tools": "^1.13.0"
+  }
+}

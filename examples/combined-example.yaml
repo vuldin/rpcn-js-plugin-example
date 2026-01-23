@@ -1,0 +1,13 @@
+# Example combining both the counter input and uppercase processor
+
+input:
+  counter:
+    max_count: 5
+    delay_ms: 1000
+
+pipeline:
+  processors:
+    - uppercase: {}
+
+output:
+  stdout: {}
